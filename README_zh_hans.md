@@ -28,6 +28,7 @@
 
 | `kristal`                                                                                                                     | `kristal-i18n` |
 | ----------------------------------------------------------------------------------------------------------------------------- | -------------- |
+| [v0.11.0-dev](https://github.com/KristalTeam/Kristal/commit/eeb62345937bb572561174d973d8e51f6327c869) (`eeb6234`, 2026-12-07) |                |
 | [v0.11.0-dev](https://github.com/KristalTeam/Kristal/commit/eaf9e0ef4472f2a8090a76fc8b6194230c3e30f7) (`eaf9e0e`, 2026-10-18) | 0.6.1          |
 | [v0.11.0-dev](https://github.com/KristalTeam/Kristal/commit/8e592d84065263138d4e92593f0a4ab780d93822) (`8e592d8`, 2026-09-21) | 0.6.0          |
 | [v0.11.0-dev](https://github.com/KristalTeam/Kristal/commit/f62afea63ccab02f468c24ac0d096bd8a2c9aa81) (`f62afea`, 2026-08-16) | 0.5.0 - 0.5.3  |
